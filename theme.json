@@ -81,6 +81,11 @@
           "slug": "grey"
         },
         {
+          "color": "#242323",
+          "name": "Dark Grey",
+          "slug": "dark-grey"
+        },
+        {
           "color": "#009640",
           "name": "Primary",
           "slug": "primary"
