@@ -7,7 +7,7 @@ Author URI: https://cya.org.uk
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 7.4
-Version: 12.3.8
+Version: 12.4.0
 License: GNU General Public License v3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Text Domain: frosty-youth
@@ -265,6 +265,28 @@ iframe[src*="youtu.be"] {
   font-size: var(--wp--preset--font-size--x-large) !important;
 }
 
+/* -- Submenu toggle (dropdown arrow) -- */
+/* WCAG 2.5.8 target size: the clickable button must be at least 24x24px.
+   The arrow SVG keeps its own size and sits centred in the button.
+   The mobile accordion rules below make it larger (2.5rem) on mobile. */
+
+.wp-block-navigation .wp-block-navigation-item .wp-block-navigation-submenu__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  flex-shrink: 0;
+}
+
+.wp-block-navigation:not(.mobile-menu) .wp-block-navigation-item .wp-block-navigation-submenu__toggle svg {
+  width: 12px;
+  height: 12px;
+  margin-top: 0;
+}
+
 /* -- Mobile Submenu Accordion -- */
 /* Scoped to .mobile-menu - the class WordPress already renders directly on
    the vertical/mobile <nav> element (see the pre-existing .mobile-menu rule
@@ -495,7 +517,7 @@ iframe[src*="youtu.be"] {
 .wpcf7 label {
   font-size: var(--wp--preset--font-size--small);
   font-weight: var(--wp--custom--font-weight--medium);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0rem;
   display: block;
 }
 
